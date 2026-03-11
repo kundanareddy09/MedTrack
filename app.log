@@ -1,0 +1,150 @@
+2026-03-03 12:32:44,030 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 12:32:44,030 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 12:32:44,033 - INFO -  * Restarting with stat
+2026-03-03 12:34:13,835 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 12:34:13,837 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 12:34:13,839 - INFO -  * Restarting with stat
+2026-03-03 12:34:18,574 - WARNING -  * Debugger is active!
+2026-03-03 12:34:18,580 - INFO -  * Debugger PIN: 676-553-616
+2026-03-03 12:34:56,058 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "GET / HTTP/1.1" 200 -
+2026-03-03 12:34:56,180 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-03 12:34:56,266 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-03 12:34:59,641 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:59] "GET /login HTTP/1.1" 200 -
+2026-03-03 12:34:59,659 - INFO - 127.0.0.1 - - [03/Mar/2026 12:34:59] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-03 12:35:03,908 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:03] "GET /register HTTP/1.1" 200 -
+2026-03-03 12:35:03,926 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-03 12:35:37,868 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-03-03 12:35:37,907 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-03 12:35:37,920 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-03 12:35:37,959 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=PnzxnzepEHcxnRz1Kcww HTTP/1.1" 200 -
+2026-03-03 12:35:37,972 - INFO - 127.0.0.1 - - [03/Mar/2026 12:35:37] "GET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-03 14:08:21,555 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.2.194:5000
+2026-03-03 14:08:21,556 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-03 14:08:21,557 - INFO -  * Restarting with stat
+2026-03-03 14:08:26,129 - WARNING -  * Debugger is active!
+2026-03-03 14:08:26,131 - INFO -  * Debugger PIN: 676-553-6162026-03-11 11:53:20,337 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.177.252.184:5000
+2026-03-11 11:53:20,340 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-11 11:53:20,342 - INFO -  * Restarting with stat
+2026-03-11 11:53:24,913 - WARNING -  * Debugger is active!
+2026-03-11 11:53:24,932 - INFO -  * Debugger PIN: 453-390-680
+2026-03-11 11:54:30,206 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.177.252.184:5000
+2026-03-11 11:54:30,206 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-11 11:54:30,207 - INFO -  * Restarting with stat
+2026-03-11 11:54:34,624 - WARNING -  * Debugger is active!
+2026-03-11 11:54:34,625 - INFO -  * Debugger PIN: 453-390-680
+2026-03-11 11:55:23,342 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.177.252.184:5000
+2026-03-11 11:55:23,342 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-11 11:55:23,343 - INFO -  * Restarting with stat
+2026-03-11 11:55:27,761 - WARNING -  * Debugger is active!
+2026-03-11 11:55:27,762 - INFO -  * Debugger PIN: 453-390-680
+2026-03-11 11:58:44,776 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:44] code 400, message Bad request version ('ç1Ï`$\x8fl¦\x93=ó{hÑ«é²ÇÁF\x91l\x84\x96Ð´\x0f\x02³«[U')
+2026-03-11 11:58:44,777 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:44] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03\x13=Ðj.)À\x8f,-ºy\x89ÜÚ»\x1d~\x1aÑ\x9d\x85\x99íçE\x04\x9e\x04ªÐN \x85ï"m\x07\x10\x83Ý£x\x11$\x7f2\x05uåv9fÍ\x0b,¨)\x96,:´\x96@|\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥JJ\x00\x00\x003\x04ï\x04í\x1a\x1a\x00\x01\x00\x11ì\x04ÀNia'\x07\x9bY;µ4\x95\x81ò\x9bDµ\x00ÄÞ¼\x81Y¥\x87\x82zÎ\x13\x15j%@«\x86p\x1cç1Ï`$\x8fl¦\x93=ó{hÑ«é²ÇÁF\x91l\x84\x96Ð´\x0f\x02³«[U[0m" 400 -
+2026-03-11 11:58:44,779 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:44] code 400, message Bad request version ('ÆæË¥àÿ\x01\x00\x01\x00\x00')
+2026-03-11 11:58:44,779 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:44] "[31m[1m\x16\x03\x01\x06Ò\x01\x00\x06Î\x03\x03à\\-º\x9c9\x07<CSg(\x8c\x8eØÎt°\x98­\x7f\x81\x1faÚ]ù¡?\x0c~\x90 ý\x17\x9b\x87\x09À\x93\x95\x8e]\x8eo\x16Þ\x92\x0e0D\x09¯±"=§\x8b5\x18ªôÂ<J\x00 êê\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06e\x1a\x1a\x00\x00\x00\x1b\x00\x03\x02\x00\x02\x00-\x00\x02\x01\x01þ\x0d\x00Ú\x00\x00\x01\x00\x01ù\x00 &ÄÅ¯W\x84ªtÖ+ó£\x11t|öÖrøÐ¢Ñ\x01ÑÈ¾\x07^s¹w&\x00°óºõï¨}]dè\x8d;\x8a+ÿ¿úº\x96\x88àbÐÒ\x8f)7f\x1e:üª+¿rðÚn×,("`É\x12\x88\x90\x98\x8cm\x9e7 úz¬¹½3t\x12K»à\x05½Ï_\x05Å;\x1buû<\x87\x9d\x94mÕ¨w<9åUË\x8fv\x94Ñ¦\x88¡\x9fÛ½\x17tã\x1d8Y6ÅÖyØ\x8c¯ÜR¿\x123Ë3-\x15Sh{Ï^¿<®;°OÔf\x0d×°\x84\x96àJâ~ªá\x86\x7fFª\x1d4a\x12?NäÍ\x1b£½|Ó\x9aF9WFk\x92Î!Ó\x16\x09ÆæË¥àÿ\x01\x00\x01\x00\x00[0m" 400 -
+2026-03-11 11:58:45,036 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:45] code 400, message Bad request version ('»SÆÆ\x84g\x00³×´\x88é')
+2026-03-11 11:58:45,036 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:45] "[31m[1m\x16\x03\x01\x06ò\x01\x00\x06î\x03\x03¨ì>J\x9b¡\x06%\x86$ ç§\x7f/\x7fâëSâOê±\x88Ëeä\x04Ë3\x18« \x97ü»¥\x85º\x7fo\x1e»3ª¹²Ùß\x1aØñ\x95æã\x8c³\x884ûêÑª³×\x00 úú\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06\x85\x8a\x8a\x00\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04ï\x04íZZ\x00\x01\x00\x11ì\x04À°:¤ |[%õ|÷RSlX\x00eõ$\x9a\x1a\x8d×2 O\x0c\x1bj\x98Wvû\x12\x97\x85»SÆÆ\x84g\x00³×´\x88é[0m" 400 -
+2026-03-11 11:58:45,087 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:45] code 400, message Bad request version ('²U\x11\x1b')
+2026-03-11 11:58:45,088 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:45] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03çü\x91\x82µ|ÛÙÙ=ÖýGó\x1f=\x8f)hÇw\x96\x11ñ§\x97M\x7fÿ\x9bâ\x9f \x9e\x13s0ed\x09¥+ç\x07\x13ð­\\J\x11j\x0f\x82´¨\x0e\x80ç3·\x1a^w/H\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06¥::\x00\x00\x00#\x00\x00\x00\x0d\x00\x12\x00\x10\x04\x03\x08\x04\x04\x01\x05\x03\x08\x05\x05\x01\x08\x06\x06\x01\x00\x17\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1\x00-\x00\x02\x01\x01\x00\x12\x00\x00\x003\x04ï\x04í::\x00\x01\x00\x11ì\x04À \x1a.\x95z\x8fP\x015\x1f\x05£Ì«°\x04Ø@\x18·QëP`\x15£=:\\\x96¢Ä\x8bJEo¨\x00\x9f´¸»&;\x02\x1fê&w ²U\x11\x1b[0m" 400 -
+2026-03-11 11:58:45,089 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:45] code 400, message Bad request version ('Gr:\x88´+×±NJi\xad5\x04\x12Ge©4¼\x06RE\x9d;')
+2026-03-11 11:58:45,090 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:45] "[31m[1m\x16\x03\x01\x06²\x01\x00\x06®\x03\x03s }JõÜw¢/.á\x9eCrNûò-ÛTs!q\x9e\x0b\x9d\x99\x09\x1et\x03û )¸ð\x1c\x169!\x8aD»Gí\x9eD\x09Ò\x1bøM\x82 \x0f$zsf9õé>\x89\x85\x00 \x8a\x8a\x13\x01\x13\x02\x13\x03À+À/À,À0Ì©Ì¨À\x13À\x14\x00\x9c\x00\x9d\x00/\x005\x01\x00\x06E\x9a\x9a\x00\x00\x00-\x00\x02\x01\x01\x00\x12\x00\x00\x00\x10\x00\x0e\x00\x0c\x02h2\x08http/1.1ÿ\x01\x00\x01\x00\x00\x05\x00\x05\x01\x00\x00\x00\x00\x003\x04ï\x04í\x9a\x9a\x00\x01\x00\x11ì\x04ÀB£-]B\x16O\x88RùõÎFúh\x9c«}TÌ\x8atöNü'\x81ò\x84\x8aêsg|Ü\x9dè8q\x91×E°©«Í\x01+\x01T\x80ù$E\x13ôd\x0cê\x1b\x02´\x10½õÎÇZ\x95Ú\x87w\x92â\x04úÒ=©H\x85.D`\x0eH6\x85\x9b\x0c®T\x05\x06\x8bpãTYû\x8c\x17ãÁ|\x86ÄÂcØP\x938i%e©¸G\x7fZKÄ\x1bñG\x97\x1b\x04 Gr:\x88´+×±NJi­5\x04\x12Ge©4¼\x06RE\x9d;[0m" 400 -
+2026-03-11 11:58:45,353 - ERROR - 127.0.0.1 - - [11/Mar/2026 11:58:45] code 400, message Bad request version ('ÿcUVðH[\x83±®Y\x8bÙ¤¸\x16ã*')
+2026-03-11 11:58:45,354 - INFO - 127.0.0.1 - - [11/Mar/2026 11:58:45] "[31m[1m\x16\x03\x01\x07\x12\x01\x00\x07\x0e\x03\x03[\x89\\*¹¥½\x8a\x1f¦À(BP\x18\x14ÝÑ\x96¥«²ÜÿØÒÛ\x8c\x89CÆ\x03 \x1cÿcUVðH[\x83±®Y\x8bÙ¤¸\x16ã*[0m" 400 -
+2026-03-11 11:59:22,478 - INFO - 127.0.0.1 - - [11/Mar/2026 11:59:22] "GET / HTTP/1.1" 200 -
+2026-03-11 11:59:22,570 - INFO - 127.0.0.1 - - [11/Mar/2026 11:59:22] "GET /static/css/style.css HTTP/1.1" 200 -
+2026-03-11 11:59:28,729 - INFO - 127.0.0.1 - - [11/Mar/2026 11:59:28] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-11 12:00:17,803 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:17] "GET /login HTTP/1.1" 200 -
+2026-03-11 12:00:17,844 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:17] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:00:36,526 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:36] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 12:00:36,566 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:36] "GET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-11 12:00:36,566 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:36] "GET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-11 12:00:36,579 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:36] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=rPfWUnwX09GC5g4vzpJP HTTP/1.1" 200 -
+2026-03-11 12:00:36,631 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:36] "GET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-11 12:00:52,970 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:52] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 12:00:53,007 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:00:53,015 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 12:00:53,030 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=rPfWUnwX09GC5g4vzpJP HTTP/1.1[0m" 304 -
+2026-03-11 12:00:53,052 - INFO - 127.0.0.1 - - [11/Mar/2026 12:00:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-11 12:06:38,339 - INFO -  * Detected change in 'C:\\Users\\skund\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\MedTrack\\app.py', reloading
+2026-03-11 12:06:38,345 - INFO -  * Detected change in 'C:\\Users\\skund\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\MedTrack\\app.py', reloading
+2026-03-11 12:06:38,628 - INFO -  * Restarting with stat
+2026-03-11 12:06:38,774 - INFO -  * Restarting with stat
+2026-03-11 12:06:45,374 - WARNING -  * Debugger is active!
+2026-03-11 12:06:45,376 - INFO -  * Debugger PIN: 453-390-680
+2026-03-11 12:07:00,445 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.177.252.184:5000
+2026-03-11 12:07:00,445 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-11 12:07:00,446 - INFO -  * Restarting with stat
+2026-03-11 12:07:06,900 - WARNING -  * Debugger is active!
+2026-03-11 12:07:06,903 - INFO -  * Debugger PIN: 453-390-680
+2026-03-11 12:07:39,725 - INFO - 127.0.0.1 - - [11/Mar/2026 12:07:39] "GET / HTTP/1.1" 200 -
+2026-03-11 12:07:39,853 - INFO - 127.0.0.1 - - [11/Mar/2026 12:07:39] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:07:52,050 - INFO - 127.0.0.1 - - [11/Mar/2026 12:07:52] "GET /login HTTP/1.1" 200 -
+2026-03-11 12:07:52,075 - INFO - 127.0.0.1 - - [11/Mar/2026 12:07:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:08:05,914 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:05] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 12:08:05,950 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:05] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:08:05,952 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:05] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 12:08:05,965 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:05] "GET /login?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1" 200 -
+2026-03-11 12:08:06,013 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:06] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-11 12:08:20,572 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:20] "GET /register HTTP/1.1" 200 -
+2026-03-11 12:08:20,597 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:20] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:08:46,179 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:46] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-03-11 12:08:46,221 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:46] "GET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-11 12:08:46,225 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:46] "GET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-11 12:08:46,250 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:46] "GET /register?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1" 200 -
+2026-03-11 12:08:46,266 - INFO - 127.0.0.1 - - [11/Mar/2026 12:08:46] "GET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-11 12:09:05,175 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:05] "GET /login HTTP/1.1" 200 -
+2026-03-11 12:09:05,207 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:05] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:09:15,410 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:15] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 12:09:15,443 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:15] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:09:15,446 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:15] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 12:09:15,457 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:15] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1[0m" 304 -
+2026-03-11 12:09:15,475 - INFO - 127.0.0.1 - - [11/Mar/2026 12:09:15] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-11 12:10:03,597 - INFO - 127.0.0.1 - - [11/Mar/2026 12:10:03] "GET /register HTTP/1.1" 200 -
+2026-03-11 12:10:03,634 - INFO - 127.0.0.1 - - [11/Mar/2026 12:10:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:24:53,161 - INFO - 127.0.0.1 - - [11/Mar/2026 12:24:53] "GET /login HTTP/1.1" 200 -
+2026-03-11 12:24:53,199 - INFO - 127.0.0.1 - - [11/Mar/2026 12:24:53] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:25:00,458 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:00] "GET /register HTTP/1.1" 200 -
+2026-03-11 12:25:00,504 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:00] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:25:15,955 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:15] "[35m[1mPOST /register HTTP/1.1[0m" 500 -
+2026-03-11 12:25:16,006 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:16] "[36mGET /register?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:25:16,024 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:16] "[36mGET /register?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 12:25:16,068 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:16] "[36mGET /register?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1[0m" 304 -
+2026-03-11 12:25:16,103 - INFO - 127.0.0.1 - - [11/Mar/2026 12:25:16] "[36mGET /register?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-11 12:26:22,920 - INFO - 127.0.0.1 - - [11/Mar/2026 12:26:22] "GET / HTTP/1.1" 200 -
+2026-03-11 12:26:23,044 - INFO - 127.0.0.1 - - [11/Mar/2026 12:26:23] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:31:44,989 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:44] "GET /login HTTP/1.1" 200 -
+2026-03-11 12:31:45,022 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:45] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:31:53,075 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:53] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 12:31:53,108 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 12:31:53,111 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 12:31:53,129 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1[0m" 304 -
+2026-03-11 12:31:53,189 - INFO - 127.0.0.1 - - [11/Mar/2026 12:31:53] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
+2026-03-11 17:52:56,472 - INFO - 127.0.0.1 - - [11/Mar/2026 17:52:56] "GET / HTTP/1.1" 200 -
+2026-03-11 17:52:56,494 - INFO - 127.0.0.1 - - [11/Mar/2026 17:52:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 17:53:03,163 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:03] "GET /login HTTP/1.1" 200 -
+2026-03-11 17:53:03,200 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:03] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2026-03-11 17:53:09,918 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:09] "[35m[1mPOST /login HTTP/1.1[0m" 500 -
+2026-03-11 17:53:09,950 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:09] "[36mGET /login?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1[0m" 304 -
+2026-03-11 17:53:09,964 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:09] "[36mGET /login?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1[0m" 304 -
+2026-03-11 17:53:09,987 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:09] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png&s=71FvCgVzBzTuTKVdhX4e HTTP/1.1[0m" 304 -
+2026-03-11 17:53:10,054 - INFO - 127.0.0.1 - - [11/Mar/2026 17:53:10] "[36mGET /login?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1[0m" 304 -
